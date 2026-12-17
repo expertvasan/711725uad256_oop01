@@ -1,6 +1,12 @@
 from book import Book
+from ebook import EBook
+from library import Library
 
-fluent = Book("Fluent Python", "Luciano Ramalho", 2)
-print(fluent.describe())
-fluent.borrow()
-print(fluent.describe())
+library = Library("Campus Library")
+library.add(Book("Fluent Python", "Luciano Ramalho", 2))
+library.add(Book.from_line("Automate the Boring Stuff;Al Sweigart;1"))
+library.add(EBook("Python Tricks", "Dan Bader", 5))
+
+print(library.report())
+print(library.find("Python Tricks").loan_days())
+print(library.find("Dune"))
