@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T10:37:57Z",
+  "generated_at": "2026-12-17T10:39:36Z",
   "installation_id": "a894a9d9-d724-46fb-a312-4003b33d4dcc",
   "integrity_flags": [],
-  "log_head_hash": "0db4630928f20372cb9ea784428a4f01508cf5869e0a4142fb46e6b7447ad6aa",
-  "log_head_seq": 77,
-  "previous_commit": "ac93a3f130ab746214c63e3162c4909d663767d0",
-  "previous_snapshot_hash": "4c0db385fd9d24f63d1d84c342a25bda393c35f1eff427d53ae547d8b2e737bd",
+  "log_head_hash": "37fc9cf6e933583d72ff70acf0196792b3916adf15b340f027c16818a37f9fe7",
+  "log_head_seq": 89,
+  "previous_commit": "b5c7fcbe5225ae6b2e18f9556d36e89d88bae2b7",
+  "previous_snapshot_hash": "a074939cb0c4ceb318beca7c7bcc0a3e7329e36840e30afac30260809ffdfea4",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "38450b77-7d2c-49be-93c6-12020f781cf2",
+  "snapshot_id": "7ab9bea2-75cd-4615-a894-f047bb098d1d",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -31,6 +31,10 @@
       {
         "earned_at": "2026-12-17T10:08:46Z",
         "id": "module_mastered"
+      },
+      {
+        "earned_at": "2026-12-17T10:38:08Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -521,7 +525,7 @@
           },
           {
             "activity_id": "m4-predict-poly",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -549,7 +553,10 @@
         ],
         "activities_passed": 12,
         "activities_total": 15,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 8000,
+          "score": 8000
+        },
         "module_id": "m4-polymorphism-abstraction"
       },
       {
@@ -761,7 +768,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 277
+    "xp_total": 287
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
